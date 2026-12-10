@@ -1,3 +1,3 @@
-version=0.1.3
-url=https://github.com/ooqis/dma-fw-gen-releases/releases/download/v0.1.3/DMAFWGen.exe
-sha256=d3b87f5f3cd6769e06ddb1402553874db81696787e7503323e76f93bb465aa53
+version=0.1.4
+url=https://github.com/ooqis/dma-fw-gen-releases/releases/download/v0.1.4/DMAFWGen.exe
+sha256=3d16184518d3548ed3be99b2ee30fa665e526da10bd375339a5884f892ebb0bb
